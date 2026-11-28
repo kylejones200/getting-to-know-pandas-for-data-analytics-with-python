@@ -9,6 +9,8 @@ dependencies = [
     "pandas>=3.0.3",
     "pytest>=9.0.3",
     "pyyaml>=6.0.3",
+    "duckdb>=2.0.1",
+    "polars>=2.2.0",
 ]
 
 [tool.pytest.ini_options]
