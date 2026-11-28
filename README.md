@@ -14,28 +14,20 @@ Pandas can be as simple or as complex as you need it to be. As an analysis toolk
 
 Medium article: [Getting to Know Pandas for Data Analytics with Python](https://medium.com/@kylejones_47003/getting-to-know-pandas-for-data-analytics-with-python-7386da28dd33)
 
-## Project Structure
+## Files
 
-```
-.
-├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # Pandas analytics functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files
-└── images/            # Generated plots and figures
+- `Pandas_for_Data_Analysis.ipynb` and its `.py` export: the article's pandas walkthrough.
+- `polars_duckdb/core.py`: group-by aggregation, missing-value summary and a category-means plot with Polars and DuckDB.
+- `article.mplstyle`: the shared matplotlib style the plotting code loads.
+
+## How to run
+
+```bash
+uv sync
+uv run python Pandas_for_Data_Analysis.py
 ```
 
-## Configuration
-
-Edit `config.yaml` to customize:
-- Data source or synthetic generation
-- Operations to perform (groupby, sort, filter)
-- Output settings
+The walkthrough reads `data/MER_T02_01.csv` and `data/EnergyData.xlsx`, which are not bundled; place them in `data/` first.
 
 ## Pandas Operations
 
@@ -49,7 +41,6 @@ Common operations demonstrated:
 
 - By default, generates synthetic data for demonstration.
 - Operations depend on data structure.
-- Customize operations list in config.yaml.
 
 ## Disclaimer
 

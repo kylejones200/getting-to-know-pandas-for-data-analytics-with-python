@@ -52,8 +52,6 @@ python-dateutil==2.9.0.post0
     # via
     #   matplotlib
     #   pandas
-pyyaml==6.0.3
-    # via getting-to-know-pandas-for-data-analytics-with-pyt
 six==1.17.0
     # via python-dateutil
 typing-extensions==4.16.0

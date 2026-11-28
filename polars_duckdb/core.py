@@ -6,6 +6,8 @@ import duckdb
 import matplotlib.pyplot as plt
 import polars as pl
 
+plt.style.use(Path(__file__).resolve().parent.parent / "article.mplstyle")
+
 
 def aggregate_by_category(
     df: pl.DataFrame, category_col: str, value_cols: list[str]
