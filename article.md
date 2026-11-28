@@ -297,11 +297,11 @@ df = pd.read_csv(path)
 df['date'] = pd.to_datetime(df['date'])
  
 # Set 'date' as the index
-df.set_index(‘='date', inplace=True)
+df.set_index('date', inplace=True)
  
 # Group by ‘state’ and resample by quarter, calculating the sum of ‘cases’ and ‘deaths’
 #state_by_qtr = df.groupby('state').resample('Q').sum().head(n=12)
-state_by_qtr = df.groupby('state')[['cases', 'deaths']].resample('Q').sum().head(n=12)
+state_by_qtr = df.groupby('state')[['cases', 'deaths']].resample('QE').sum().head(n=12)
  
 # Print the result
 print(state_by_qtr)
